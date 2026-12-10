@@ -1,16 +1,37 @@
-## Hi there 👋
+## Nishan Pokharel
+**Backend Engineer · Distributed Systems**
 
-<!--
-**git-nishan-pokharel/git-nishan-pokharel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and ship backend services, from the data model to the pipeline that deploys them.
 
-Here are some ideas to get you started:
+**2.5+ years** &nbsp;·&nbsp; **Core backend contributor on multiple production platforms**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Core stack:** `TypeScript` `Node.js` `NestJS` `PostgreSQL` `Kafka` `Redis` `Docker` `AWS`
+
+---
+
+### What I do best
+
+⚡ **Real-time & event-driven systems**: WebSockets, Kafka, RabbitMQ, microservices
+
+💳 **Payment integrations**: QR and wallet payments, webhooks, settlement flows
+
+🔌 **Enterprise & third-party integrations**: ERP systems, SOAP & REST APIs, data migrations
+
+🧱 **Multi-tenant platforms**: gRPC, RBAC / ABAC, background job queues
+
+🚀 **Shipping to production**: Docker, AWS, CI/CD pipelines, OpenTelemetry & Grafana monitoring
+
+---
+
+### Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,postgres,redis,mongodb,prisma,kafka,rabbitmq,graphql,docker,aws,nginx,githubactions,grafana&perline=8" />
+</p>
+
+`gRPC` `BullMQ` `WebSockets` `mTLS` `Ansible` `GitLab CI` `Claude Code`
+
+---
+
+<a href="https://linkedin.com/in/nishan-pokharel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:nishanpokharel010@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
